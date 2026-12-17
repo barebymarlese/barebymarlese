@@ -2812,8 +2812,8 @@ Opening Hours: Monday–Friday 5pm–8pm • Saturday 9am–11am
  try{if(sessionStorage.getItem('bare_floating_offer_dismissed_2026')==='yes')return;}catch(e){}
  var nav=document.querySelector('header.nav');
  function syncHeaderSpace(){if(!nav)return;document.body.style.paddingTop=Math.ceil(nav.getBoundingClientRect().height)+'px';}
- offer.hidden=false;
- offer.classList.add('is-visible');
+// offer.hidden=false;
+// offer.classList.add('is-visible');
  syncHeaderSpace();
  window.addEventListener('resize',syncHeaderSpace,{passive:true});
  if(window.ResizeObserver&&nav){new ResizeObserver(syncHeaderSpace).observe(nav);}
