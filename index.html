@@ -2761,6 +2761,10 @@ Opening Hours: Monday–Friday 5pm–8pm • Saturday 9am–11am
   function stored(){try{return localStorage.getItem(key)}catch(e){return null}}
   function save(value){try{localStorage.setItem(key,value)}catch(e){}}
   function enableAnalytics(){
+    if(document.readyState==='loading'){
+      document.addEventListener('DOMContentLoaded', enableAnalytics, {once:true});
+      return;
+    }
     if(loaded)return;
     loaded=true;
     var script=document.createElement('script');
